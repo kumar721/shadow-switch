@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="lightGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#ffe066" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#ff9900" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff9900" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shadowBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#240046" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Background Disc -->
+  <circle cx="32" cy="32" r="30" fill="#0d0f1f" stroke="#3c2f6d" stroke-width="2"/>
+  <!-- Shadow projection polygon -->
+  <polygon points="32,24 54,48 40,56 26,38" fill="url(#shadowBeam)"/>
+  <!-- Caster block -->
+  <rect x="24" y="24" width="14" height="14" rx="2" fill="#1b1d36" stroke="#00f0ff" stroke-width="1.5"/>
+  <!-- Light source orb -->
+  <circle cx="18" cy="18" r="9" fill="url(#lightGlow)" filter="url(#glow)"/>
+  <circle cx="18" cy="18" r="4" fill="#ffffff"/>
+  <!-- Ambient Sparkles -->
+  <circle cx="48" cy="20" r="1.5" fill="#00f0ff" opacity="0.8"/>
+  <circle cx="50" cy="36" r="1.2" fill="#c77dff" opacity="0.9"/>
+  <circle cx="16" cy="48" r="1" fill="#ffe066" opacity="0.7"/>
+</svg>
